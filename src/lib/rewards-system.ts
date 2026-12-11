@@ -15,18 +15,18 @@ export interface MilestoneReward {
 export type MilestoneStatus = "earned" | "current" | "locked";
 
 export const levelBenefits: LevelBenefit[] = [
-  { level: 1, name: "Starter", riseCoinsRequired: 300, directBonus: 30, indirectBonus: 8, teamBonus: 0 },
-  { level: 2, name: "Bronze", riseCoinsRequired: 600, directBonus: 30, indirectBonus: 9, teamBonus: 0 },
-  { level: 3, name: "Silver", riseCoinsRequired: 1000, directBonus: 32, indirectBonus: 9, teamBonus: 5 },
-  { level: 4, name: "Gold", riseCoinsRequired: 1300, directBonus: 33, indirectBonus: 10, teamBonus: 6 },
-  { level: 5, name: "Platinum", riseCoinsRequired: 1600, directBonus: 34, indirectBonus: 11, teamBonus: 7 },
-  { level: 6, name: "Diamond", riseCoinsRequired: 2000, directBonus: 35, indirectBonus: 11, teamBonus: 8 },
-  { level: 7, name: "Elite", riseCoinsRequired: 4000, directBonus: 36, indirectBonus: 12, teamBonus: 9 },
-  { level: 8, name: "Royal", riseCoinsRequired: 8000, directBonus: 37, indirectBonus: 12, teamBonus: 10 },
-  { level: 9, name: "Master", riseCoinsRequired: 15000, directBonus: 38, indirectBonus: 13, teamBonus: 10 },
-  { level: 10, name: "Superior", riseCoinsRequired: 25000, directBonus: 39, indirectBonus: 13, teamBonus: 10 },
-  { level: 11, name: "Champion", riseCoinsRequired: 50000, directBonus: 40, indirectBonus: 13, teamBonus: 10 },
-  { level: 12, name: "Ultimate", riseCoinsRequired: 100000, directBonus: 40, indirectBonus: 14, teamBonus: 10 },
+  { level: 1, name: "Starter", riseCoinsRequired: 300, directBonus: 70, indirectBonus: 2, teamBonus: 0 },
+  { level: 2, name: "Bronze", riseCoinsRequired: 600, directBonus: 70, indirectBonus: 2, teamBonus: 0 },
+  { level: 3, name: "Silver", riseCoinsRequired: 1000, directBonus: 70, indirectBonus: 2, teamBonus: 1 },
+  { level: 4, name: "Gold", riseCoinsRequired: 1300, directBonus: 70, indirectBonus: 2, teamBonus: 1 },
+  { level: 5, name: "Platinum", riseCoinsRequired: 1600, directBonus: 70, indirectBonus: 2, teamBonus: 1 },
+  { level: 6, name: "Diamond", riseCoinsRequired: 2000, directBonus: 70, indirectBonus: 2, teamBonus: 1 },
+  { level: 7, name: "Elite", riseCoinsRequired: 4000, directBonus: 70, indirectBonus: 2, teamBonus: 1 },
+  { level: 8, name: "Royal", riseCoinsRequired: 8000, directBonus: 71, indirectBonus: 2, teamBonus: 1 },
+  { level: 9, name: "Master", riseCoinsRequired: 15000, directBonus: 72, indirectBonus: 2, teamBonus: 1 },
+  { level: 10, name: "Superior", riseCoinsRequired: 25000, directBonus: 73, indirectBonus: 2, teamBonus: 1 },
+  { level: 11, name: "Champion", riseCoinsRequired: 50000, directBonus: 74, indirectBonus: 2, teamBonus: 1 },
+  { level: 12, name: "Ultimate", riseCoinsRequired: 100000, directBonus: 75, indirectBonus: 2, teamBonus: 1 },
 ];
 
 export const milestoneRewards: MilestoneReward[] = [
