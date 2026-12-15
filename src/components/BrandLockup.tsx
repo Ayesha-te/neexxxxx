@@ -1,5 +1,5 @@
-import brandLogo from "@/assets/logo.jpeg";
-import { BRAND_NAME, BRAND_SHORT_NAME, BRAND_TAGLINE } from "@/lib/brand";
+import { BRAND_TAGLINE } from "@/lib/brand";
+import { useSiteBrand } from "@/lib/useSiteBrand";
 import { cn } from "@/lib/utils";
 
 type BrandLockupProps = {
@@ -16,14 +16,16 @@ export function BrandLockup({
   imageClassName,
   titleClassName,
   subtitleClassName,
-  name = BRAND_SHORT_NAME,
+  name,
   subtitle = BRAND_TAGLINE,
 }: BrandLockupProps) {
+  const brand = useSiteBrand();
+  const displayName = name ?? brand.shortName;
   return (
     <div className={cn("flex items-center gap-3", className)}>
       <img
-        src={brandLogo}
-        alt={`${BRAND_NAME} logo`}
+        src={brand.logoUrl}
+        alt={`${brand.name} logo`}
         className={cn(
           "size-11 shrink-0 rounded-[1.35rem] border border-primary/15 bg-white object-cover shadow-[0_16px_40px_-24px_var(--color-primary)]",
           imageClassName,
@@ -31,7 +33,7 @@ export function BrandLockup({
       />
       <div className="min-w-0">
         <div className={cn("font-semibold leading-tight text-foreground", titleClassName)}>
-          {name}
+          {displayName}
         </div>
         {subtitle ? (
           <div

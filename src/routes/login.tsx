@@ -7,7 +7,8 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { apiRequest, readSession, writeSession, type AppUser } from "@/lib/api";
-import { BRAND_NAME, pageTitle } from "@/lib/brand";
+import { pageTitle } from "@/lib/brand";
+import { useSiteBrand } from "@/lib/useSiteBrand";
 import { getAdminWhatsAppLink } from "@/lib/whatsapp";
 
 type SiteInfoResponse = {
@@ -25,6 +26,7 @@ function LoginPage() {
   const [password, setPassword] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [siteInfo, setSiteInfo] = useState<SiteInfoResponse | null>(null);
+  const brand = useSiteBrand();
 
   useEffect(() => {
     if (readSession()?.token) {
@@ -52,7 +54,7 @@ function LoginPage() {
           </p>
         </div>
         <div className="text-xs text-muted-foreground">
-          (c) 2026 {BRAND_NAME}. All rights reserved.
+          (c) 2026 {brand.name}. All rights reserved.
         </div>
       </div>
       <div className="flex items-center justify-center p-6 lg:p-12">
